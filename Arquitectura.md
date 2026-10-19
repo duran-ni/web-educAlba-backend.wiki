@@ -4,6 +4,24 @@ El backend es una API REST con una **arquitectura en capas organizada por funcio
 
 ---
 
+## 💻 Tecnologías
+
+| Categoría | Tecnología |
+|-----------|------------|
+| Lenguaje | Java 25 |
+| Framework | Spring Boot 4.1 (Web MVC, Data JPA, Validation, Mail) |
+| Seguridad | Spring Security (HTTP Basic + sesión por cookie + remember-me) |
+| Base de datos | PostgreSQL 17 dockerizada (Docker Compose) |
+| Multimedia | Cloudinary (fotos y vídeos de la galería, fotos de profesores) |
+| Correo | Spring Mail + Mailtrap (sandbox de desarrollo) |
+| Utilidades | Lombok |
+| Testing | JUnit 5, MockMvc, Spring Security Test, Testcontainers |
+| Cobertura | JaCoCo (mínimo exigido 70 %) |
+| Build | Maven (wrapper incluido) |
+| CI | GitHub Actions |
+
+---
+
 ## 📦 Estructura de paquetes
 
 ```
@@ -176,4 +194,4 @@ try {
 
 ## 🗺️ Diagramas relacionados
 
-En el README están los [diagramas de clases](https://github.com/duran-ni/web-educAlba-backend#-diagrama-de-clases) (modelo de dominio y capas) y los [diagramas de secuencia](https://github.com/duran-ni/web-educAlba-backend#-diagramas-de-secuencia) de login, inscripción, tiempo real y galería.
+En la página [Diagramas](Diagramas) están los [diagramas de clases](Diagramas#-diagrama-de-clases) (modelo de dominio y capas) y los [diagramas de secuencia](Diagramas#-diagramas-de-secuencia) de login, inscripción, tiempo real y galería.

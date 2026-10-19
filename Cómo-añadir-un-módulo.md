@@ -234,5 +234,5 @@ Ejecuta `mvnw.cmd verify` para comprobar que todo pasa y que la cobertura sigue 
 - [ ] Ruta bajo `/api/public`, `/api/dashboard` o `/api/admin` según quién la use
 - [ ] Tests de integración: caso correcto, validación, 404 y sin sesión
 - [ ] Si afecta a los indicadores del administrador, llamar a `dashboardEventsService.notifyChange()` (ver [Tiempo real con SSE](Tiempo-real-con-SSE))
-- [ ] Documentar los endpoints en la tabla del README
+- [ ] Documentar los endpoints en [API REST](API-REST)
 - [ ] Una rama `feature/…` y commits atómicos (ver [Flujo de trabajo](Flujo-de-trabajo))

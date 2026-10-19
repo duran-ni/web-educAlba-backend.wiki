@@ -1,21 +1,12 @@
 # 🔄 Flujo de trabajo
 
-Cómo se ha organizado el desarrollo: planificación en Jira, control de versiones con Git y comprobación automática con GitHub Actions.
+Cómo se ha organizado el desarrollo en el día a día: control de versiones con Git y comprobación automática con GitHub Actions.
 
 ---
 
-## 📋 Planificación en Jira
+## 📋 Planificación
 
-El proyecto se gestionó con metodología ágil en Jira, asumiendo en solitario los papeles de *Product Owner*, diseño, desarrollo y QA.
-
-| Nivel | Cantidad | Ejemplo |
-|-------|----------|---------|
-| Épicas | 17 | Infraestructura, seguridad, una por cada vista de la web… |
-| Historias de usuario | 59 | Con criterios de aceptación en formato Gherkin (*Dado / Cuando / Entonces*) |
-| Tareas y subtareas | 217 | Cada subtarea es una unidad de trabajo pequeña |
-| Sprints | 3 | |
-
-Cada subtarea se corresponde con **una rama** y sus **commits atómicos**.
+El trabajo se planificó en Jira con 17 épicas, 59 historias de usuario y 217 tareas y subtareas, repartidas en 3 sprints. **Cada subtarea se corresponde con una rama y sus commits atómicos.** El detalle está en [Gestión del proyecto](Gestión-del-proyecto).
 
 ---
 

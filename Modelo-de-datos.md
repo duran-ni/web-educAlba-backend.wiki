@@ -2,10 +2,10 @@
 
 La base de datos es **PostgreSQL 17** en Docker y tiene **16 tablas**. Hibernate las genera automáticamente a partir de las entidades JPA (`ddl-auto=update`), así que el código Java es la fuente de verdad del esquema.
 
-Los diagramas completos están en el README:
+Los diagramas completos están en la página [Diagramas](Diagramas):
 
-- [Diagrama entidad-relación (notación Chen)](https://github.com/duran-ni/web-educAlba-backend#-diagrama-entidad-relación-chen): el modelo conceptual.
-- [Diagrama de base de datos (pata de gallo)](https://github.com/duran-ni/web-educAlba-backend#️-diagrama-de-base-de-datos): las tablas reales con sus columnas y claves.
+- [Diagrama entidad-relación (notación Chen)](Diagramas#-diagrama-entidad-relación-chen): el modelo conceptual.
+- [Diagrama de base de datos (pata de gallo)](Diagramas#️-diagrama-de-base-de-datos): las tablas reales con sus columnas y claves.
 
 ![Diagrama entidad-relación en notación Chen](https://raw.githubusercontent.com/duran-ni/web-educAlba-backend/main/assets/images/diagrama-entidad-relacion-chen.png)
 

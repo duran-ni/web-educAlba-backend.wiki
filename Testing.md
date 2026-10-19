@@ -1,6 +1,12 @@
 # ✅ Testing
 
-El backend tiene **203 tests** en 49 clases, todos en verde, con una cobertura del **99,5 % de instrucciones y el 100 % de ramas**. Esta página explica cómo están organizados y cómo se ejecutan; las cifras detalladas están en el [README](https://github.com/duran-ni/web-educAlba-backend#-tests).
+El backend tiene **203 tests** en 49 clases, todos en verde, con una cobertura del **99,5 % de instrucciones y el 100 % de ramas**. Esta página explica cómo están organizados y cómo se ejecutan.
+
+| Instrucciones | Ramas | Líneas | Métodos |
+|---------------|-------|--------|---------|
+| 99,5 % | 100 % | 99,8 % | 98,9 % |
+
+Los informes de cobertura los genera JaCoCo al ejecutar `mvnw.cmd verify`.
 
 ![Cobertura de tests del backend](https://raw.githubusercontent.com/duran-ni/web-educAlba-backend/main/assets/images/coverage-backend.png)
 

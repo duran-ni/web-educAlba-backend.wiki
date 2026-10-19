@@ -1,6 +1,6 @@
 # 🛠️ Guía de instalación
 
-Esta guía amplía la sección de instalación del [README](https://github.com/duran-ni/web-educAlba-backend#readme) con más detalle, sobre todo para Windows, que es el entorno donde se ha desarrollado el proyecto.
+Guía completa para poner en marcha el backend en local, con especial detalle para Windows, que es el entorno donde se ha desarrollado el proyecto. El [README](https://github.com/duran-ni/web-educAlba-backend#readme) tiene un resumen rápido de estos pasos.
 
 ---
 
